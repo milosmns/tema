@@ -4,7 +4,7 @@
 
 ![Build Status](https://img.shields.io/github/actions/workflow/status/milosmns/tema/build-ga.yml?label=Build&logo=github)
 ![Code Size](https://img.shields.io/github/languages/code-size/milosmns/tema?label=Code%20Size&logo=github&style=flat-square)
-![License](https://img.shields.io/github/license/milosmns/tema?label=License)
+[![License](https://img.shields.io/badge/License-OANAT--1.0-FA3080?logo=github&logoColor=white)](https://github.com/appifyhub/oanat-license)
 
 Text Manipulator (TEMA) helps you... well, manipulate text. 😃
 
