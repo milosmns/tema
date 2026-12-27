@@ -56,4 +56,4 @@ Feel free to open issues, pull requests, propose suggestions, ask questions, etc
 
 ### ⚖️ License
 
-MIT. See the license in [the license file](https://github.com/milosmns/tema/blob/master/LICENSE).
+OANAT-1.0. See the license in [the license file](https://github.com/milosmns/tema/blob/master/LICENSE).
